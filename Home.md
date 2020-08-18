@@ -47,8 +47,8 @@ If you need to automate the initialisation of DVault then we support a number of
 In order from most secure to least secure:
 
 | Method | Description | Example | Notes
-| ---- | ---- | ----- | ----
-|ask| dvault will prompt the user for the pass phrase | dvault init or dvault -p=ask init| This is the default method and the most secure.
+| ---- | ---- | ----------------------------------------------------------------- | ----
+|ask| dvault will prompt the user for the pass phrase | `dvault init` or `dvault -p=ask init`| This is the default method and the most secure.
 | stdin | Pipe the passphrase in via standard in | `echo 'my pass phrase' \| dvault -p=stdin init` | Using echo as this example does actually makes this the least secure. You should have your application write directly to stdin rather than spawning a process with the pass phrase on the cli.
 |env| Pass the passphrase via the environment variable DVAULT_PASSPHRASE | `export DVAULT_PASSPHRASE="my pass phrase";dvault -p=env init` 
 |arg| Pass the passphrase via a command argument | `dvault -p=arg -P="my pass phrase" init` | If you use the -P option you don't actually need to provide the -p=arg option as its assumed. You can't use the -P option with any other -p option.
