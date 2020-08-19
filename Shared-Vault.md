@@ -5,7 +5,7 @@ See the [Downloads](#Downloads) section below:
 
 Once you have downloaded DVault run the following command:
 
-```dvault decrypt <name of file sent to you>```
+```dvault unlock <name of file sent to you>```
 
 # Downloads
 
